@@ -1,5 +1,7 @@
 # titeny-ai-models
 
+> **Core bisnis Titeny:** Titeny adalah platform AI yang mengubah data menjadi wawasan dan prediksi untuk dipakai kelima divisi lain: Lumbung, TitipO, Pasaree, Pawonee, dan Pedaree. [Selengkapnya](https://github.com/Coding-Skuy/Titeny-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Model AI **inti** divisi **Titeny (AI Insight)**, org **Coding-Skuy**. Berisi model **prediksi harga** dan **prediksi panen**.
 
 Ekosistem: [Titeny-TownHall](https://github.com/Coding-Skuy/Titeny-TownHall).
